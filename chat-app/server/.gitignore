@@ -1,0 +1,14 @@
+node_modules
+*.log
+
+# SQLite database (created at runtime)
+chat.db
+chat.db-wal
+chat.db-shm
+
+# Uploaded files (created at runtime)
+uploads/*
+!uploads/.gitkeep
+
+# Secrets
+.env
